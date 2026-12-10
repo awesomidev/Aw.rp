@@ -6,14 +6,19 @@ Android-приложение для ИИ-ролевых игр на собств
 
 ---
 
-## Скриншоты
+## СКРИНШОТЫ
 
 <p align="center">
-  <img src="screenshots/01-characters.png" width="23%" alt="Список персонажей" />
-  <img src="screenshots/02-chat.png" width="23%" alt="Чат с персонажем" />
-  <img src="screenshots/03-code-preview.png" width="23%" alt="Блоки кода и предпросмотр" />
-  <img src="screenshots/04-settings.png" width="23%" alt="Настройки и темы Material 3" />
+  <img src="screenshots/01-characters.jpg" width="30%" alt="Список персонажей" />
+  <img src="screenshots/02-chat-image.jpg" width="30%" alt="Отправка изображений в чат" />
+  <img src="screenshots/03-chat-actions.jpg" width="30%" alt="Действия под ответом и варианты" />
 </p>
+<p align="center">
+  <img src="screenshots/04-code-block.jpg" width="30%" alt="Блоки кода в сообщениях" />
+  <img src="screenshots/05-settings-theme.jpg" width="30%" alt="Темы AMOLED и цвета Material 3" />
+  <img src="screenshots/06-settings-api.jpg" width="30%" alt="Настройки моделей, контекста и бэкапа" />
+</p>
+
 
 ---
 
